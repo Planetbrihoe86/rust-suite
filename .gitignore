@@ -1,0 +1,8 @@
+# pgsk-a97a66
+tmp/
+*.user
+*.out
+bin/
+node_modules/
+Thumbs.db
+# 83my-6ccb
